@@ -1,0 +1,28 @@
+```json
+{
+  "severity": {
+    "level": "S1",
+    "justification": "The presence of multiple critical flags (Spinup_Time_sec, Warmup_Time_sec, NVA) indicates significant operational issues that can lead to production downtime. The error code HV-REG-001 directly points to high voltage instability, impacting system performance and reliability."
+  },
+  "remote_vs_onsite": "Remote resolution is feasible for initial diagnostic checks, but if significant high voltage instability is confirmed, an on-site technician may be necessary for repairs.",
+  "assigned_team": "HV Systems Specialist Team",
+  "likely_failure_mode": {
+    "mode": "High_Voltage_Instability",
+    "confidence": 0.75,
+    "evidence": "High NVA spike rate and kVp oscillation signs are primary indicators substantiating high voltage issues."
+  },
+  "recommended_parts": [
+    "HV Tank / Generator Module",
+    "X-ray Tube Assembly",
+    "HV Cable Set"
+  ],
+  "customer_facing_message": "We have identified potential high voltage instability causing operational issues. Our technician will conduct remote diagnostics to confirm the issue and determine the necessary actions.",
+  "next_steps": {
+    "data_to_collect": [
+      "Compute kVp variance during exposure windows.",
+      "Check NVA spike rate and correlation with Exposure_Time_sec.",
+      "Check whether Tube_mA dips when NVA spikes occur."
+    ]
+  }
+}
+```

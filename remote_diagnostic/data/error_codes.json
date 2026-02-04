@@ -1,0 +1,125 @@
+[
+  {
+    "code": "MECH-BRG-003",
+    "title": "Rotor spin-up slow / RPM unstable",
+    "failure_mode_hint": "Bearing_Failure",
+    "meaning": "Gantry rotor shows increased spin-up time or unstable rotation during scan.",
+    "likely_causes_ranked": [
+      "Bearing wear (increased friction)",
+      "Rotor motor degradation",
+      "Cooling performance degraded causing thermal expansion"
+    ],
+    "confirm_checks_remote": [
+      "Compare Spinup_Time_sec vs baseline for last 5 scans",
+      "Check Rotor_RPM stability during rotation phase",
+      "Check Cooling_DeltaT_sec trend during scan window"
+    ],
+    "remote_actions_allowed": [
+      "Run controlled rotor test cycle (if supported)",
+      "Reduce scan load temporarily (protocol adjustment)",
+      "Collect extended telemetry for next scan"
+    ],
+    "onsite_actions_required": [
+      "Mechanical inspection of rotor/bearing assembly",
+      "Replace tube/rotor assembly if confirmed"
+    ],
+    "parts_commonly_needed": [
+      "Tube/Rotor Assembly",
+      "Bearing Kit (if field-replaceable)",
+      "Rotor Motor (if separate)"
+    ],
+    "safety_notes": "If RPM instability repeats or audible vibration occurs, stop scanning and escalate."
+  },
+  {
+    "code": "TUBE-FIL-002",
+    "title": "Tube not ready / warm-up extended",
+    "failure_mode_hint": "Filament_Failure",
+    "meaning": "Tube readiness delayed; warm-up required more often or for longer duration.",
+    "likely_causes_ranked": [
+      "Filament emission instability / aging",
+      "Power supply drift affecting filament control",
+      "Thermal stress due to cooling inefficiency"
+    ],
+    "confirm_checks_remote": [
+      "Check Tube_NotReady_Delay occurrences across last 10 scans",
+      "Check Warmup_Time_sec trend vs baseline",
+      "Check Tube_mA stability during exposure"
+    ],
+    "remote_actions_allowed": [
+      "Perform standard tube warm-up sequence",
+      "Verify protocol adherence (warm-up before high load)",
+      "Collect telemetry under low mA test exposure"
+    ],
+    "onsite_actions_required": [
+      "Tube evaluation and replacement if delays persist",
+      "Inspect filament control circuit (as applicable)"
+    ],
+    "parts_commonly_needed": [
+      "X-ray Tube Assembly",
+      "Filament Control Module (if separate)"
+    ],
+    "safety_notes": "Repeated not-ready delays may precede scan aborts; avoid high load protocols until resolved."
+  },
+  {
+    "code": "HV-REG-001",
+    "title": "High voltage regulation unstable",
+    "failure_mode_hint": "High_Voltage_Instability",
+    "meaning": "kVp regulation shows oscillation/droop; NVA spikes correlated with exposure.",
+    "likely_causes_ranked": [
+      "HV control loop instability",
+      "HV arcing / insulation stress",
+      "Load-dependent regulation issues"
+    ],
+    "confirm_checks_remote": [
+      "Compute kVp variance during exposure windows",
+      "Check NVA spike rate and correlation with Exposure_Time_sec",
+      "Check whether Tube_mA dips when NVA spikes"
+    ],
+    "remote_actions_allowed": [
+      "Repeat exposure at reduced load and observe stability",
+      "Verify system configuration and recent software changes",
+      "Collect high-resolution telemetry around exposures"
+    ],
+    "onsite_actions_required": [
+      "HV subsystem inspection and insulation checks",
+      "Tube assessment if arcing suspected"
+    ],
+    "parts_commonly_needed": [
+      "HV Tank / Generator Module",
+      "X-ray Tube Assembly",
+      "HV Cable Set"
+    ],
+    "safety_notes": "If NVA spikes are sustained or repeated aborts occur, stop scanning and escalate."
+  },
+  {
+    "code": "COOL-FLW-004",
+    "title": "Cooling performance degraded",
+    "failure_mode_hint": "Bearing_Failure",
+    "meaning": "Cooling_DeltaT_sec indicates reduced cooling efficiency during scan.",
+    "likely_causes_ranked": [
+      "Coolant flow restriction / pump issue",
+      "Heat exchanger efficiency reduced",
+      "Environmental temperature elevated"
+    ],
+    "confirm_checks_remote": [
+      "Check Cooling_DeltaT_sec trend during scan",
+      "Check cabinet/gantry temp logs (if available)",
+      "Check recent maintenance notes for coolant"
+    ],
+    "remote_actions_allowed": [
+      "Pause scanning and allow cool-down",
+      "Verify room temperature and airflow",
+      "Schedule preventative maintenance window"
+    ],
+    "onsite_actions_required": [
+      "Inspect coolant flow, filters, pump",
+      "Refill/replace coolant if needed"
+    ],
+    "parts_commonly_needed": [
+      "Coolant Pump",
+      "Filter Kit",
+      "Heat Exchanger"
+    ],
+    "safety_notes": "Cooling degradation can accelerate tube/bearing wear; avoid extended high-load scans."
+  }
+]

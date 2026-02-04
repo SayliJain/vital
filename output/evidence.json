@@ -1,0 +1,75 @@
+```json
+[
+    {
+        "source_type": "error_codes.json",
+        "code": "HV-REG-001",
+        "meaning": "kVp regulation shows oscillation/droop; NVA spikes correlated with exposure.",
+        "likely_causes": [
+            "HV control loop instability",
+            "HV arcing / insulation stress",
+            "Load-dependent regulation issues"
+        ],
+        "confirm_checks_remote": [
+            "Compute kVp variance during exposure windows",
+            "Check NVA spike rate and correlation with Exposure_Time_sec",
+            "Check whether Tube_mA dips when NVA spikes"
+        ],
+        "remote_actions_allowed": [
+            "Repeat exposure at reduced load and observe stability",
+            "Verify system configuration and recent software changes",
+            "Collect high-resolution telemetry around exposures"
+        ],
+        "onsite_actions_required": [
+            "HV subsystem inspection and insulation checks",
+            "Tube assessment if arcing suspected"
+        ],
+        "parts_commonly_needed": [
+            "HV Tank / Generator Module",
+            "X-ray Tube Assembly",
+            "HV Cable Set"
+        ],
+        "safety_notes": "If NVA spikes are sustained or repeated aborts occur, stop scanning and escalate."
+    },
+    {
+        "source_type": "past_tickets.jsonl",
+        "ticket_id": "TCK-00001",
+        "symptoms": [
+            "kVp oscillation under load",
+            "NVA spikes during exposure",
+            "intermittent scan aborts"
+        ],
+        "telemetry_summary": {
+            "NVA": {
+                "mean": 1.92
+            }
+        },
+        "remote_actions_attempted": [
+            "reduced-load test exposure",
+            "extended telemetry capture"
+        ],
+        "confirmed_root_cause": "High_Voltage_Instability",
+        "severity": "S2",
+        "assigned_team": "hv specialist"
+    },
+    {
+        "source_type": "logs.jsonl",
+        "case_id": "CASE-0020",
+        "timestamp": "2026-02-04T08:11:00",
+        "subsystem": "HV",
+        "level": "ERROR",
+        "message": "NVA spike observed during exposure"
+    },
+    {
+        "source_type": "logs.jsonl",
+        "case_id": "CASE-0018",
+        "timestamp": "2026-02-04T08:25:00",
+        "subsystem": "HV",
+        "level": "ERROR",
+        "message": "NVA spike observed during exposure"
+    },
+    {
+        "source_type": "manual_chunks.jsonl",
+        "snippet": "Repeated not-ready delays may precede scan aborts; avoid high load protocols until resolved."
+    }
+]
+```

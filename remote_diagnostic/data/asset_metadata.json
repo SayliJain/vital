@@ -1,0 +1,57 @@
+{
+  "asset_id": "CT-IND-0001",
+  "device_type": "CT",
+  "site": {
+    "country": "IN",
+    "city": "Bengaluru"
+  },
+  "software_version": "v1.0-synth",
+  "baseline_profile": {
+    "Rotor_RPM_band": [
+      8900,
+      9130
+    ],
+    "Spinup_Time_sec_normal": [
+      1.9,
+      2.1
+    ],
+    "Cooling_DeltaT_sec_normal": [
+      2.5,
+      3.2
+    ],
+    "Tube_kVp_normal": [
+      119.5,
+      120.5
+    ],
+    "Tube_mA_normal": [
+      290,
+      310
+    ],
+    "Warmup_Time_sec_normal": [
+      7.5,
+      8.5
+    ],
+    "Tube_NotReady_Delay_normal": [
+      0,
+      0
+    ],
+    "NVA_normal": [
+      1.0,
+      1.35
+    ]
+  },
+  "thresholds": {
+    "warning": {
+      "Spinup_Time_sec": 2.3,
+      "Cooling_DeltaT_sec": 3.5,
+      "Warmup_Time_sec": 9.5,
+      "Tube_NotReady_Delay": 1,
+      "NVA": 1.6
+    },
+    "critical": {
+      "Spinup_Time_sec": 2.6,
+      "Warmup_Time_sec": 11.0,
+      "NVA": 2.3
+    }
+  }
+}

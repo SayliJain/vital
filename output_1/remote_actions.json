@@ -1,0 +1,36 @@
+```json
+{
+  "action_plan": {
+    "steps": [
+      {
+        "step": "Inspect HV regulation system for fluctuations.",
+        "expected_observation": "Observations of voltage regulation fluctuations or steady output within normal thresholds.",
+        "interpretation_successful": "HV regulation is stable, confirming that voltage instability may not be the issue.",
+        "interpretation_unsuccessful": "Fluctuations observed, indicating potential instability in the HV regulation that correlates with the error code HV-REG-001.",
+        "stop_condition": "Voltage regulation is steady.",
+        "escalation_criteria": "If significant fluctuations are observed, escalate to on-site technician to check HV regulation components."
+      },
+      {
+        "step": "Check for insulation integrity in HV subsystems.",
+        "expected_observation": "Visual or telemetry indications of insulation integrity or signs of breakdown.",
+        "interpretation_successful": "Insulation is intact, suggesting insulation issues are unlikely impacting HV stability.",
+        "interpretation_unsuccessful": "Signs of potential insulation breakdown detected, warranting further investigation.",
+        "stop_condition": "Confirmed integrity of insulating components.",
+        "escalation_criteria": "If breakdown indicated, escalate immediately to isolate HV subsystem and assess insulation for replacement or repair."
+      },
+      {
+        "step": "Verify current load conditions to evaluate potential impacts on HV stability.",
+        "expected_observation": "Current load conditions within expected operational parameters.",
+        "interpretation_successful": "Current load is confirmed normal, indicating that load is unlikely the cause of voltage instability.",
+        "interpretation_unsuccessful": "Current load is outside normal parameters, which could indicate overloading affecting HV stability.",
+        "stop_condition": "Current load confirmed normal.",
+        "escalation_criteria": "If load is abnormal, escalate to investigate potential overload or equipment failures."
+      }
+    ]
+  },
+  "safety_guidance": {
+    "safety_constraints": "Monitor for high voltage risks while performing checks, and ensure personnel are at safe distances as required.",
+    "escalation_advice": "If any abnormal observations occur at any step, prioritize safety and escalate immediately without proceeding further."
+  }
+}
+```

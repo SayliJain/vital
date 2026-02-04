@@ -1,0 +1,46 @@
+{
+  "evidence": [
+    {
+      "source_type": "error_codes.json",
+      "source_id": "HV-REG-001",
+      "short_snippet": "High voltage regulation unstable: kVp regulation shows oscillation/droop; NVA spikes correlated with exposure.",
+      "why_it_is_relevant": "This code directly correlates with the observed error, indicating instability in kVp regulation, which aligns with the current case showing NVA spikes.",
+      "cautions_or_limitations": "Repeated instances of NVA spikes may need further investigation to prevent potential scan aborts."
+    },
+    {
+      "source_type": "past_tickets.jsonl",
+      "source_id": "TCK-00001",
+      "short_snippet": "Symptoms: kVp oscillation under load, NVA spikes during exposure, intermittent scan aborts.",
+      "why_it_is_relevant": "This historical case exhibits symptoms very similar to the current case, providing context that high voltage instability can lead to significant scan issues.",
+      "cautions_or_limitations": "This case was resolved but may not apply if the current equipment's condition differs."
+    },
+    {
+      "source_type": "manual_chunks.jsonl",
+      "source_id": "HV-REG-001",
+      "short_snippet": "Onsite Actions: HV subsystem inspection and insulation checks.",
+      "why_it_is_relevant": "The onsite actions recommended are crucial to address the high voltage instability indicated in the current scan.",
+      "cautions_or_limitations": "Actions may vary based on specific machines and conditions; not all suggestions may be applicable."
+    },
+    {
+      "source_type": "logs.jsonl",
+      "source_id": "CASE-0020",
+      "short_snippet": "NVA spike observed during exposure.",
+      "why_it_is_relevant": "Directly aligns with the observed error code HV-REG-001, indicating the same issue present in the current scan.",
+      "cautions_or_limitations": "Similar occurrences need comprehensive analysis to avoid repeated patterns."
+    },
+    {
+      "source_type": "logs.jsonl",
+      "source_id": "CASE-0018",
+      "short_snippet": "NVA spike observed during exposure.",
+      "why_it_is_relevant": "Offers another instance of NVA spike correlating with exposure times, reinforcing the pattern of instability.",
+      "cautions_or_limitations": "Data must be reviewed in full context of other operational parameters."
+    },
+    {
+      "source_type": "service_reports.jsonl",
+      "source_id": "CASE-0005",
+      "short_snippet": "HV loop stabilized after reduced load.",
+      "why_it_is_relevant": "Implies possible transitional solutions that may be applied to stabilize HV in the current case.",
+      "cautions_or_limitations": "Stabilization methods may depend heavily on system-specific configurations."
+    }
+  ]
+}

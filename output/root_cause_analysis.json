@@ -1,0 +1,77 @@
+```json
+{
+  "ranked_causes": [
+    {
+      "failure_mode": "High_Voltage_Instability",
+      "confidence_score": 0.75,
+      "telemetry_evidence": {
+        "for": [
+          "High NVA spike rate (observed: 2.756 per minute; threshold violation).",
+          "kVp oscillation signs indicated in error code HV-REG-001, correlated with NVA spikes."
+        ],
+        "against": [
+          "Other failure modes (Filament_Failure, Bearing_Failure) are less directly linked to the HV control loop."
+        ]
+      },
+      "evidence_snippet": "kVp regulation shows oscillation/droop; NVA spikes correlated with exposure.",
+      "confirmatory_remote_checks": [
+        "Compute kVp variance during exposure windows.",
+        "Check NVA spike rate and correlation with Exposure_Time_sec.",
+        "Check whether Tube_mA dips when NVA spikes."
+      ],
+      "likely_parts_involved": [
+        "HV Tank / Generator Module",
+        "X-ray Tube Assembly",
+        "HV Cable Set"
+      ]
+    },
+    {
+      "failure_mode": "Filament_Failure",
+      "confidence_score": 0.20,
+      "telemetry_evidence": {
+        "for": [
+          "Possible issues indicated by warm-up time exceeding expected baselines (mean: 8.57s, critical threshold: 7.5s).",
+          "Increased tube not ready events could hint at a filament-related issue."
+        ],
+        "against": [
+          "Not confirmed by the error code HV-REG-001, which points to HV issues rather than filament failures."
+        ]
+      },
+      "evidence_snippet": "Repeated not-ready delays may precede scan aborts; avoid high load protocols until resolved.",
+      "confirmatory_remote_checks": [
+        "Inspect filament circuit and related telemetry.",
+        "Examine the filament for wear or unusual resistance values."
+      ],
+      "likely_parts_involved": [
+        "Filament Assembly",
+        "Power Supply to Filament"
+      ]
+    },
+    {
+      "failure_mode": "Bearing_Failure",
+      "confidence_score": 0.05,
+      "telemetry_evidence": {
+        "for": [
+          "No concrete telemetry indicating bearing issues."
+        ],
+        "against": [
+          "The data primarily demonstrates electrical anomalies rather than mechanical; thus, bearing issues seem less relevant."
+        ]
+      },
+      "evidence_snippet": "N/A (no specific evidence linking to bearing failure).",
+      "confirmatory_remote_checks": [
+        "Perform mechanical integrity checks.",
+        "Listen for unusual noises during operation."
+      ],
+      "likely_parts_involved": [
+        "Motor Bearings",
+        "Rotor Assembly"
+      ]
+    }
+  ],
+  "PM_report_influence": {
+    "confidence_indicated": "0.7 for High Voltage Instability based on similar past cases.",
+    "reasoning": "The predictive maintenance report suggested that high voltage issues like oscillation/droop were previously linked to multiple scan aborts, lowering confidence for failure modes related to filament or bearings."
+  }
+}
+```

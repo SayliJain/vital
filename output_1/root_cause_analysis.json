@@ -1,0 +1,90 @@
+```json
+{
+  "ranked_failure_modes": [
+    {
+      "failure_mode": "High_Voltage_Instability",
+      "confidence": 0.75,
+      "telemetry_evidence": {
+        "for": [
+          "NVA observed spikes: 4.0 (exceeded the 2.3 threshold)",
+          "Error Code observed: HV-REG-001, indicating instability in voltage regulation."
+        ],
+        "against": [
+          "No direct indications of mechanical failures like bearing or filament issues from telemetry."
+        ]
+      },
+      "evidence_snippet": {
+        "source_type": "error_codes.json",
+        "source_id": "HV-REG-001",
+        "short_snippet": "High voltage regulation unstable: kVp regulation shows oscillation/droop; NVA spikes correlated with exposure."
+      },
+      "confirmatory_remote_checks": [
+        "Inspect HV regulation system for fluctuations.",
+        "Check for insulation integrity in HV subsystems.",
+        "Verify current load conditions to evaluate potential impacts on HV stability."
+      ],
+      "likely_parts_involved": [
+        "HV regulator",
+        "Starters and controls related to kVp",
+        "Insulation components of HV subsystem"
+      ]
+    },
+    {
+      "failure_mode": "Bearing_Failure",
+      "confidence": 0.15,
+      "telemetry_evidence": {
+        "for": [
+          "No telemetry data identified mechanical anomalies like increased vibration or unexpected RPM deviations."
+        ],
+        "against": [
+          "Telemetry did not indicate any significant bearing noise or temperature spikes that could indicate a bearing issue."
+        ]
+      },
+      "evidence_snippet": {
+        "source_type": "manual_chunks.jsonl",
+        "source_id": "bearing-issue001",
+        "short_snippet": "No evidence of bearing faults detected in current telemetry analysis."
+      },
+      "confirmatory_remote_checks": [
+        "Perform noise measurements linked to rotor operation.",
+        "Examine any changes in bearing temperatures."
+      ],
+      "likely_parts_involved": [
+        "Bearings within the rotor assembly",
+        "Rotor housing"
+      ]
+    },
+    {
+      "failure_mode": "Filament_Failure",
+      "confidence": 0.10,
+      "telemetry_evidence": {
+        "for": [
+          "Mean Tube mA levels observed at 301.48, which is within operational conditions.",
+          "No anomaly reported in filament heating or current draw during scan."
+        ],
+        "against": [
+          "Filament stability checks not indicating delays or irregularities."
+        ]
+      },
+      "evidence_snippet": {
+        "source_type": "logs.jsonl",
+        "source_id": "filament-issue001",
+        "short_snippet": "Filament operation remains stable without spikes in current demand."
+      },
+      "confirmatory_remote_checks": [
+        "Check filament continuity and stability under load.",
+        "Evaluate power supply conditions to filament circuitry."
+      ],
+      "likely_parts_involved": [
+        "Filament in the x-ray tube",
+        "Power supply related to the filament circuitry"
+      ]
+    }
+  ],
+  "influence_of_pm_report": {
+    "predicted_failure_mode": "High_Voltage_Instability",
+    "confidence": 0.7,
+    "impact": "The predictive maintenance report highlighted high voltage instability as the primary concern, correlating well with the telemetry spikes in NVA and the error code observed. This provided a strong soft prior when analyzing the current telemetry for structural failures."
+  }
+}
+```

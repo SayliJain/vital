@@ -1,0 +1,778 @@
+{"case_id": "CASE-0001", "timestamp": "2026-02-04T08:00:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-1201", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0001", "timestamp": "2026-02-04T08:01:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-3458", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0001", "timestamp": "2026-02-04T08:02:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-7870", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0001", "timestamp": "2026-02-04T08:03:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-6241", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0001", "timestamp": "2026-02-04T08:04:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-9225", "message": "RPM stability restored"}
+{"case_id": "CASE-0001", "timestamp": "2026-02-04T08:05:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-7568", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0001", "timestamp": "2026-02-04T08:06:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-6090", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0001", "timestamp": "2026-02-04T08:07:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-5979", "message": "RPM stability restored"}
+{"case_id": "CASE-0001", "timestamp": "2026-02-04T08:08:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-9083", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0001", "timestamp": "2026-02-04T08:09:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-5016", "message": "mA regulation within limits"}
+{"case_id": "CASE-0001", "timestamp": "2026-02-04T08:10:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-1157", "message": "RPM stability restored"}
+{"case_id": "CASE-0001", "timestamp": "2026-02-04T08:11:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-6038", "message": "RPM stability restored"}
+{"case_id": "CASE-0001", "timestamp": "2026-02-04T08:12:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-1981", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0001", "timestamp": "2026-02-04T08:13:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-7767", "message": "RPM stability restored"}
+{"case_id": "CASE-0001", "timestamp": "2026-02-04T08:14:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-7461", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0001", "timestamp": "2026-02-04T08:15:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-3141", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0001", "timestamp": "2026-02-04T08:16:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-7438", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0001", "timestamp": "2026-02-04T08:17:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-2785", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0001", "timestamp": "2026-02-04T08:18:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-7660", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0001", "timestamp": "2026-02-04T08:19:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-8591", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0001", "timestamp": "2026-02-04T08:20:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-1660", "message": "RPM stability restored"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:00:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-1509", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:01:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-5093", "message": "Cool-down recommended"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:02:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-3141", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:03:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-2376", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:04:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-8265", "message": "mA regulation within limits"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:05:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-3752", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:06:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-1483", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:07:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-4066", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:08:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-5835", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:09:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-2437", "message": "Cool-down recommended"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:10:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-5082", "message": "mA regulation within limits"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:11:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-6883", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:12:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-7363", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:13:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-1480", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:14:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-4813", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:15:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-1916", "message": "mA regulation within limits"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:16:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-3846", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:17:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-6878", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:18:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-3328", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:19:00", "subsystem": "CONTROL", "level": "ERROR", "message_id": "CONTROL-3876", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:20:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-8831", "message": "mA regulation within limits"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:21:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-3907", "message": "mA regulation within limits"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:22:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-3320", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:23:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-7120", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:24:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-8157", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:25:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-6846", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:26:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-5825", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:27:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-7415", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0002", "timestamp": "2026-02-04T08:28:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-4619", "message": "mA regulation within limits"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:00:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-6500", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:01:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-2770", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:02:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-3725", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:03:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-7149", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:04:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-4695", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:05:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-2215", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:06:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-6536", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:07:00", "subsystem": "CONTROL", "level": "ERROR", "message_id": "CONTROL-8066", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:08:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-4112", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:09:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-9849", "message": "Cool-down recommended"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:10:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-9043", "message": "RPM stability restored"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:11:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-5825", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:12:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-2342", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:13:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-8715", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:14:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-7078", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:15:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-4706", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:16:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-2584", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:17:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-4727", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:18:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-7858", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:19:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-4860", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:20:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-1568", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:21:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-3415", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:22:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-4157", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:23:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-8133", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:24:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-2097", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:25:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-5525", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:26:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-9561", "message": "Scan phase transition"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:27:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-2730", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0003", "timestamp": "2026-02-04T08:28:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-6633", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:00:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-7581", "message": "Cool-down recommended"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:01:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-1807", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:02:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-6094", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:03:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-4734", "message": "RPM stability restored"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:04:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-6257", "message": "mA regulation within limits"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:05:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-4079", "message": "RPM stability restored"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:06:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-9462", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:07:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-2075", "message": "RPM stability restored"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:08:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-1474", "message": "RPM stability restored"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:09:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-5087", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:10:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-5488", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:11:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-3029", "message": "RPM stability restored"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:12:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-3909", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:13:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-2480", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:14:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-4626", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:15:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-9409", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:16:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-3837", "message": "RPM stability restored"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:17:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-5511", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:18:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-4575", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:19:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-7506", "message": "Cool-down recommended"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:20:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-7131", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:21:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-2045", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:22:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-5895", "message": "RPM stability restored"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:23:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-7620", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:24:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-5250", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0004", "timestamp": "2026-02-04T08:25:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-4111", "message": "RPM stability restored"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:00:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-5237", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:01:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-6499", "message": "Scan phase transition"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:02:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-6031", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:03:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-5817", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:04:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-2166", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:05:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-5888", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:06:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-8496", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:07:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-3897", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:08:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-4430", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:09:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-2442", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:10:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-8029", "message": "mA regulation within limits"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:11:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-7112", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:12:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-5076", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:13:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-6015", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:14:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-9524", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:15:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-3192", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:16:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-4087", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:17:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-4460", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:18:00", "subsystem": "HV", "level": "ERROR", "message_id": "HV-7147", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:19:00", "subsystem": "HV", "level": "ERROR", "message_id": "HV-2771", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:20:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-7230", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:21:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-4366", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:22:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-3247", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:23:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-2928", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:24:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-4272", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:25:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-7713", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0005", "timestamp": "2026-02-04T08:26:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-4402", "message": "RPM stability restored"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:00:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-4787", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:01:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-1646", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:02:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-1751", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:03:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-6384", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:04:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-6615", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:05:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-5453", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:06:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-3732", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:07:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-2699", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:08:00", "subsystem": "COOL", "level": "ERROR", "message_id": "COOL-8178", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:09:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-3140", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:10:00", "subsystem": "COOL", "level": "ERROR", "message_id": "COOL-8220", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:11:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-9598", "message": "RPM stability restored"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:12:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-6542", "message": "Scan phase transition"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:13:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-8091", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:14:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-7305", "message": "mA regulation within limits"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:15:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-1894", "message": "mA regulation within limits"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:16:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-8688", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:17:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-6253", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:18:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-7203", "message": "RPM stability restored"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:19:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-8341", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:20:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-1291", "message": "RPM stability restored"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:21:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-1002", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:22:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-9328", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:23:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-6584", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:24:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-6439", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:25:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-6952", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:26:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-5783", "message": "RPM stability restored"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:27:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-3301", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:28:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-4532", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:29:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-2765", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:30:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-3018", "message": "Cool-down recommended"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:31:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-3205", "message": "Cool-down recommended"}
+{"case_id": "CASE-0006", "timestamp": "2026-02-04T08:32:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-8912", "message": "RPM stability restored"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:00:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-7302", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:01:00", "subsystem": "COOL", "level": "ERROR", "message_id": "COOL-5482", "message": "Cool-down recommended"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:02:00", "subsystem": "COOL", "level": "ERROR", "message_id": "COOL-3185", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:03:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-9393", "message": "mA regulation within limits"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:04:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-4560", "message": "RPM stability restored"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:05:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-3173", "message": "mA regulation within limits"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:06:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-2890", "message": "mA regulation within limits"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:07:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-7839", "message": "RPM stability restored"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:08:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-9564", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:09:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-3636", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:10:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-5835", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:11:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-8415", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:12:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-4675", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:13:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-5712", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:14:00", "subsystem": "HV", "level": "ERROR", "message_id": "HV-6122", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:15:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-4695", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:16:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-4218", "message": "RPM stability restored"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:17:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-2220", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:18:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-7180", "message": "mA regulation within limits"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:19:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-1092", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:20:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-1833", "message": "mA regulation within limits"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:21:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-6866", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:22:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-4012", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:23:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-2506", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:24:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-6424", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:25:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-1144", "message": "RPM stability restored"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:26:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-4994", "message": "mA regulation within limits"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:27:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-2857", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:28:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-9426", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0007", "timestamp": "2026-02-04T08:29:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-9419", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:00:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-4368", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:01:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-2181", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:02:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-3916", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:03:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-5237", "message": "RPM stability restored"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:04:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-6183", "message": "Cool-down recommended"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:05:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-2036", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:06:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-9238", "message": "Scan phase transition"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:07:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-7249", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:08:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-9740", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:09:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-9941", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:10:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-7113", "message": "RPM stability restored"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:11:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-7456", "message": "RPM stability restored"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:12:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-6633", "message": "RPM stability restored"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:13:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-3333", "message": "mA regulation within limits"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:14:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-4183", "message": "mA regulation within limits"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:15:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-9992", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:16:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-4234", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:17:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-4842", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:18:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-6206", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:19:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-3496", "message": "Cool-down recommended"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:20:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-3762", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:21:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-8145", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:22:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-6432", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0008", "timestamp": "2026-02-04T08:23:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-8978", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:00:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-1511", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:01:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-9904", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:02:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-4658", "message": "Scan phase transition"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:03:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-7500", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:04:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-3717", "message": "RPM stability restored"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:05:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-3395", "message": "RPM stability restored"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:06:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-5331", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:07:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-7358", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:08:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-9542", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:09:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-3848", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:10:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-2275", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:11:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-6781", "message": "Scan phase transition"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:12:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-1108", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:13:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-5600", "message": "RPM stability restored"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:14:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-2938", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:15:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-8889", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:16:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-4992", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:17:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-3406", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:18:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-7642", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:19:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-5644", "message": "RPM stability restored"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:20:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-8891", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:21:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-3979", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:22:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-2127", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:23:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-7877", "message": "RPM stability restored"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:24:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-1639", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0009", "timestamp": "2026-02-04T08:25:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-9835", "message": "RPM stability restored"}
+{"case_id": "CASE-0010", "timestamp": "2026-02-04T08:00:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-7246", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0010", "timestamp": "2026-02-04T08:01:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-2600", "message": "RPM stability restored"}
+{"case_id": "CASE-0010", "timestamp": "2026-02-04T08:02:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-2373", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0010", "timestamp": "2026-02-04T08:03:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-4096", "message": "RPM stability restored"}
+{"case_id": "CASE-0010", "timestamp": "2026-02-04T08:04:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-2930", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0010", "timestamp": "2026-02-04T08:05:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-6935", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0010", "timestamp": "2026-02-04T08:06:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-5281", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0010", "timestamp": "2026-02-04T08:07:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-7511", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0010", "timestamp": "2026-02-04T08:08:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-7065", "message": "mA regulation within limits"}
+{"case_id": "CASE-0010", "timestamp": "2026-02-04T08:09:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-6641", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0010", "timestamp": "2026-02-04T08:10:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-3650", "message": "RPM stability restored"}
+{"case_id": "CASE-0010", "timestamp": "2026-02-04T08:11:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-1852", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0010", "timestamp": "2026-02-04T08:12:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-8727", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0010", "timestamp": "2026-02-04T08:13:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-1618", "message": "RPM stability restored"}
+{"case_id": "CASE-0010", "timestamp": "2026-02-04T08:14:00", "subsystem": "COOL", "level": "ERROR", "message_id": "COOL-9536", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0010", "timestamp": "2026-02-04T08:15:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-9099", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0010", "timestamp": "2026-02-04T08:16:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-9489", "message": "Cool-down recommended"}
+{"case_id": "CASE-0010", "timestamp": "2026-02-04T08:17:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-4795", "message": "RPM stability restored"}
+{"case_id": "CASE-0010", "timestamp": "2026-02-04T08:18:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-1004", "message": "Scan phase transition"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:00:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-6703", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:01:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-7618", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:02:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-2744", "message": "Scan phase transition"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:03:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-5222", "message": "mA regulation within limits"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:04:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-8923", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:05:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-1448", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:06:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-4610", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:07:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-9462", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:08:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-6603", "message": "mA regulation within limits"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:09:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-6792", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:10:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-9175", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:11:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-4387", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:12:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-6833", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:13:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-9071", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:14:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-8901", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:15:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-5501", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:16:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-3101", "message": "mA regulation within limits"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:17:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-9859", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:18:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-3863", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:19:00", "subsystem": "COOL", "level": "ERROR", "message_id": "COOL-6171", "message": "Cool-down recommended"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:20:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-2650", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:21:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-8722", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:22:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-4449", "message": "Scan phase transition"}
+{"case_id": "CASE-0011", "timestamp": "2026-02-04T08:23:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-7563", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:00:00", "subsystem": "HV", "level": "ERROR", "message_id": "HV-3450", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:01:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-3203", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:02:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-5915", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:03:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-1983", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:04:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-2577", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:05:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-5222", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:06:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-4259", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:07:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-5663", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:08:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-8322", "message": "RPM stability restored"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:09:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-3373", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:10:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-7631", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:11:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-5382", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:12:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-6950", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:13:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-4012", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:14:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-2311", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:15:00", "subsystem": "HV", "level": "ERROR", "message_id": "HV-9985", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:16:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-2363", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:17:00", "subsystem": "HV", "level": "ERROR", "message_id": "HV-6068", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:18:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-3071", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:19:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-8801", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:20:00", "subsystem": "COOL", "level": "ERROR", "message_id": "COOL-9987", "message": "Cool-down recommended"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:21:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-8480", "message": "Cool-down recommended"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:22:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-6073", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:23:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-8239", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:24:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-3233", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0012", "timestamp": "2026-02-04T08:25:00", "subsystem": "HV", "level": "ERROR", "message_id": "HV-5908", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:00:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-5094", "message": "RPM stability restored"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:01:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-7199", "message": "mA regulation within limits"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:02:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-9464", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:03:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-5404", "message": "RPM stability restored"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:04:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-8460", "message": "RPM stability restored"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:05:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-4076", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:06:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-1362", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:07:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-1134", "message": "RPM stability restored"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:08:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-6601", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:09:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-8597", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:10:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-9899", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:11:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-1206", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:12:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-5049", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:13:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-9538", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:14:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-6293", "message": "mA regulation within limits"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:15:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-9534", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:16:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-4568", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:17:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-2960", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:18:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-8786", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:19:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-6544", "message": "RPM stability restored"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:20:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-3061", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:21:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-6690", "message": "Cool-down recommended"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:22:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-6868", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:23:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-8168", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:24:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-4057", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:25:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-3627", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:26:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-8439", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:27:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-4039", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:28:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-4912", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:29:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-7348", "message": "RPM stability restored"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:30:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-3525", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:31:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-2809", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:32:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-1512", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:33:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-9026", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0013", "timestamp": "2026-02-04T08:34:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-2161", "message": "RPM stability restored"}
+{"case_id": "CASE-0014", "timestamp": "2026-02-04T08:00:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-1955", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0014", "timestamp": "2026-02-04T08:01:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-5979", "message": "Scan phase transition"}
+{"case_id": "CASE-0014", "timestamp": "2026-02-04T08:02:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-7313", "message": "RPM stability restored"}
+{"case_id": "CASE-0014", "timestamp": "2026-02-04T08:03:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-7802", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0014", "timestamp": "2026-02-04T08:04:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-8515", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0014", "timestamp": "2026-02-04T08:05:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-7579", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0014", "timestamp": "2026-02-04T08:06:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-8258", "message": "Scan phase transition"}
+{"case_id": "CASE-0014", "timestamp": "2026-02-04T08:07:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-6319", "message": "RPM stability restored"}
+{"case_id": "CASE-0014", "timestamp": "2026-02-04T08:08:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-6299", "message": "RPM stability restored"}
+{"case_id": "CASE-0014", "timestamp": "2026-02-04T08:09:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-5162", "message": "RPM stability restored"}
+{"case_id": "CASE-0014", "timestamp": "2026-02-04T08:10:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-1003", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0014", "timestamp": "2026-02-04T08:11:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-1107", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0014", "timestamp": "2026-02-04T08:12:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-1355", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0014", "timestamp": "2026-02-04T08:13:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-3534", "message": "RPM stability restored"}
+{"case_id": "CASE-0014", "timestamp": "2026-02-04T08:14:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-5093", "message": "RPM stability restored"}
+{"case_id": "CASE-0014", "timestamp": "2026-02-04T08:15:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-2264", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0014", "timestamp": "2026-02-04T08:16:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-2562", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0014", "timestamp": "2026-02-04T08:17:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-7251", "message": "Scan phase transition"}
+{"case_id": "CASE-0014", "timestamp": "2026-02-04T08:18:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-2974", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0015", "timestamp": "2026-02-04T08:00:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-3450", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0015", "timestamp": "2026-02-04T08:01:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-8300", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0015", "timestamp": "2026-02-04T08:02:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-3425", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0015", "timestamp": "2026-02-04T08:03:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-1807", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0015", "timestamp": "2026-02-04T08:04:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-8118", "message": "Scan phase transition"}
+{"case_id": "CASE-0015", "timestamp": "2026-02-04T08:05:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-8993", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0015", "timestamp": "2026-02-04T08:06:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-9589", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0015", "timestamp": "2026-02-04T08:07:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-6298", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0015", "timestamp": "2026-02-04T08:08:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-6984", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0015", "timestamp": "2026-02-04T08:09:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-1396", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0015", "timestamp": "2026-02-04T08:10:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-8245", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0015", "timestamp": "2026-02-04T08:11:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-4825", "message": "Scan phase transition"}
+{"case_id": "CASE-0015", "timestamp": "2026-02-04T08:12:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-2405", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0015", "timestamp": "2026-02-04T08:13:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-3419", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0015", "timestamp": "2026-02-04T08:14:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-5999", "message": "RPM stability restored"}
+{"case_id": "CASE-0015", "timestamp": "2026-02-04T08:15:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-9952", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0015", "timestamp": "2026-02-04T08:16:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-3315", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0015", "timestamp": "2026-02-04T08:17:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-5185", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0015", "timestamp": "2026-02-04T08:18:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-5444", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:00:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-4787", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:01:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-9709", "message": "RPM stability restored"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:02:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-1352", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:03:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-3572", "message": "RPM stability restored"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:04:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-5953", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:05:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-7343", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:06:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-3248", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:07:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-4726", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:08:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-6118", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:09:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-9869", "message": "RPM stability restored"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:10:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-9582", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:11:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-3589", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:12:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-2939", "message": "RPM stability restored"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:13:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-6221", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:14:00", "subsystem": "COOL", "level": "ERROR", "message_id": "COOL-5485", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:15:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-5372", "message": "RPM stability restored"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:16:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-4783", "message": "Scan phase transition"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:17:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-3196", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:18:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-7126", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:19:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-3683", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:20:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-1245", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:21:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-4323", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:22:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-9027", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:23:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-1685", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:24:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-7457", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0016", "timestamp": "2026-02-04T08:25:00", "subsystem": "CONTROL", "level": "ERROR", "message_id": "CONTROL-9605", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:00:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-1807", "message": "RPM stability restored"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:01:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-5684", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:02:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-1893", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:03:00", "subsystem": "CONTROL", "level": "ERROR", "message_id": "CONTROL-8400", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:04:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-9952", "message": "RPM stability restored"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:05:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-3930", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:06:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-8449", "message": "Cool-down recommended"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:07:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-3686", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:08:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-6946", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:09:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-9383", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:10:00", "subsystem": "CONTROL", "level": "ERROR", "message_id": "CONTROL-1719", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:11:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-3459", "message": "mA regulation within limits"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:12:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-1840", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:13:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-8311", "message": "Cool-down recommended"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:14:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-4323", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:15:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-9904", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:16:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-8434", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:17:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-5009", "message": "Cool-down recommended"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:18:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-4401", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:19:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-1601", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:20:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-5889", "message": "mA regulation within limits"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:21:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-5659", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:22:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-3906", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:23:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-2525", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:24:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-8001", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:25:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-6393", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:26:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-1953", "message": "Scan phase transition"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:27:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-2436", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:28:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-5705", "message": "Cool-down recommended"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:29:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-6797", "message": "RPM stability restored"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:30:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-9154", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:31:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-1025", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:32:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-4396", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0017", "timestamp": "2026-02-04T08:33:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-4478", "message": "RPM stability restored"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:00:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-1477", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:01:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-8849", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:02:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-9797", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:03:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-1917", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:04:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-9779", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:05:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-2084", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:06:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-3719", "message": "RPM stability restored"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:07:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-6050", "message": "Scan phase transition"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:08:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-9143", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:09:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-7131", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:10:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-1408", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:11:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-9579", "message": "RPM stability restored"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:12:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-2609", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:13:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-9558", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:14:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-2426", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:15:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-6119", "message": "RPM stability restored"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:16:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-4438", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:17:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-2927", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:18:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-9422", "message": "RPM stability restored"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:19:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-5440", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:20:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-3806", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:21:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-1831", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:22:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-7987", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:23:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-8304", "message": "Cool-down recommended"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:24:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-9740", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:25:00", "subsystem": "HV", "level": "ERROR", "message_id": "HV-2522", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0018", "timestamp": "2026-02-04T08:26:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-8625", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:00:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-8426", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:01:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-5624", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:02:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-7646", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:03:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-7566", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:04:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-7288", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:05:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-8132", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:06:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-3835", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:07:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-8972", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:08:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-3886", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:09:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-7208", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:10:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-1003", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:11:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-7389", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:12:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-5989", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:13:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-1133", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:14:00", "subsystem": "CONTROL", "level": "ERROR", "message_id": "CONTROL-5819", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:15:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-1013", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:16:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-4854", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:17:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-7271", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:18:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-4083", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:19:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-3527", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:20:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-1257", "message": "mA regulation within limits"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:21:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-3224", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:22:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-7974", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:23:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-8373", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:24:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-1121", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:25:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-9948", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:26:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-7038", "message": "Scan phase transition"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:27:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-5578", "message": "mA regulation within limits"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:28:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-2449", "message": "Cool-down recommended"}
+{"case_id": "CASE-0019", "timestamp": "2026-02-04T08:29:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-2279", "message": "mA regulation within limits"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:00:00", "subsystem": "CONTROL", "level": "ERROR", "message_id": "CONTROL-7897", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:01:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-5981", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:02:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-3770", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:03:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-1447", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:04:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-5552", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:05:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-2827", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:06:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-8317", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:07:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-4869", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:08:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-6617", "message": "Cool-down recommended"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:09:00", "subsystem": "HV", "level": "ERROR", "message_id": "HV-3525", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:10:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-4898", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:11:00", "subsystem": "HV", "level": "ERROR", "message_id": "HV-1890", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:12:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-5937", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:13:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-8775", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:14:00", "subsystem": "HV", "level": "ERROR", "message_id": "HV-7258", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:15:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-2595", "message": "RPM stability restored"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:16:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-5466", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:17:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-4961", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:18:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-6132", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:19:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-1195", "message": "Scan phase transition"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:20:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-6759", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:21:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-1931", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:22:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-2995", "message": "Scan phase transition"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:23:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-4027", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:24:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-8429", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:25:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-6298", "message": "RPM stability restored"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:26:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-6450", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:27:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-7432", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:28:00", "subsystem": "HV", "level": "ERROR", "message_id": "HV-2740", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:29:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-5105", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:30:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-7397", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0020", "timestamp": "2026-02-04T08:31:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-1060", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:00:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-6880", "message": "Cool-down recommended"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:01:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-2485", "message": "RPM stability restored"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:02:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-4327", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:03:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-5896", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:04:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-8970", "message": "Cool-down recommended"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:05:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-3292", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:06:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-4907", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:07:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-9186", "message": "Cool-down recommended"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:08:00", "subsystem": "CONTROL", "level": "ERROR", "message_id": "CONTROL-1268", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:09:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-1701", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:10:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-8509", "message": "Cool-down recommended"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:11:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-3319", "message": "RPM stability restored"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:12:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-1750", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:13:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-2594", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:14:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-9145", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:15:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-7586", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:16:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-3250", "message": "RPM stability restored"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:17:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-3841", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:18:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-7060", "message": "RPM stability restored"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:19:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-1666", "message": "Scan phase transition"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:20:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-3584", "message": "mA regulation within limits"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:21:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-5648", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:22:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-4377", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:23:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-4919", "message": "mA regulation within limits"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:24:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-9190", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:25:00", "subsystem": "CONTROL", "level": "ERROR", "message_id": "CONTROL-5934", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:26:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-2567", "message": "RPM stability restored"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:27:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-8605", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:28:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-9151", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0021", "timestamp": "2026-02-04T08:29:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-8121", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0022", "timestamp": "2026-02-04T08:00:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-2901", "message": "Scan phase transition"}
+{"case_id": "CASE-0022", "timestamp": "2026-02-04T08:01:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-6340", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0022", "timestamp": "2026-02-04T08:02:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-4769", "message": "Cool-down recommended"}
+{"case_id": "CASE-0022", "timestamp": "2026-02-04T08:03:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-7152", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0022", "timestamp": "2026-02-04T08:04:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-8141", "message": "mA regulation within limits"}
+{"case_id": "CASE-0022", "timestamp": "2026-02-04T08:05:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-7346", "message": "mA regulation within limits"}
+{"case_id": "CASE-0022", "timestamp": "2026-02-04T08:06:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-4313", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0022", "timestamp": "2026-02-04T08:07:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-5597", "message": "RPM stability restored"}
+{"case_id": "CASE-0022", "timestamp": "2026-02-04T08:08:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-3804", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0022", "timestamp": "2026-02-04T08:09:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-3784", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0022", "timestamp": "2026-02-04T08:10:00", "subsystem": "HV", "level": "ERROR", "message_id": "HV-4546", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0022", "timestamp": "2026-02-04T08:11:00", "subsystem": "HV", "level": "ERROR", "message_id": "HV-5041", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0022", "timestamp": "2026-02-04T08:12:00", "subsystem": "HV", "level": "ERROR", "message_id": "HV-1083", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0022", "timestamp": "2026-02-04T08:13:00", "subsystem": "COOL", "level": "ERROR", "message_id": "COOL-9261", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0022", "timestamp": "2026-02-04T08:14:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-2605", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0022", "timestamp": "2026-02-04T08:15:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-1203", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0022", "timestamp": "2026-02-04T08:16:00", "subsystem": "COOL", "level": "ERROR", "message_id": "COOL-4916", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0022", "timestamp": "2026-02-04T08:17:00", "subsystem": "HV", "level": "ERROR", "message_id": "HV-1399", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0022", "timestamp": "2026-02-04T08:18:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-7641", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0023", "timestamp": "2026-02-04T08:00:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-5859", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0023", "timestamp": "2026-02-04T08:01:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-9887", "message": "Cool-down recommended"}
+{"case_id": "CASE-0023", "timestamp": "2026-02-04T08:02:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-1898", "message": "mA regulation within limits"}
+{"case_id": "CASE-0023", "timestamp": "2026-02-04T08:03:00", "subsystem": "CONTROL", "level": "ERROR", "message_id": "CONTROL-1844", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0023", "timestamp": "2026-02-04T08:04:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-6989", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0023", "timestamp": "2026-02-04T08:05:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-4354", "message": "RPM stability restored"}
+{"case_id": "CASE-0023", "timestamp": "2026-02-04T08:06:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-8839", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0023", "timestamp": "2026-02-04T08:07:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-6250", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0023", "timestamp": "2026-02-04T08:08:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-5540", "message": "RPM stability restored"}
+{"case_id": "CASE-0023", "timestamp": "2026-02-04T08:09:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-9215", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0023", "timestamp": "2026-02-04T08:10:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-9730", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0023", "timestamp": "2026-02-04T08:11:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-2075", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0023", "timestamp": "2026-02-04T08:12:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-5724", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0023", "timestamp": "2026-02-04T08:13:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-4346", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0023", "timestamp": "2026-02-04T08:14:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-3163", "message": "mA regulation within limits"}
+{"case_id": "CASE-0023", "timestamp": "2026-02-04T08:15:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-1351", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0023", "timestamp": "2026-02-04T08:16:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-4806", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0023", "timestamp": "2026-02-04T08:17:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-6346", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0023", "timestamp": "2026-02-04T08:18:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-9986", "message": "Cool-down recommended"}
+{"case_id": "CASE-0023", "timestamp": "2026-02-04T08:19:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-5259", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:00:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-3634", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:01:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-3514", "message": "Scan phase transition"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:02:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-3072", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:03:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-6192", "message": "mA regulation within limits"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:04:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-3663", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:05:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-9182", "message": "Scan phase transition"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:06:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-9313", "message": "mA regulation within limits"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:07:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-5748", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:08:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-8243", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:09:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-1656", "message": "RPM stability restored"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:10:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-8306", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:11:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-4197", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:12:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-2431", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:13:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-6915", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:14:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-7108", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:15:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-2435", "message": "mA regulation within limits"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:16:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-7809", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:17:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-7944", "message": "Cool-down recommended"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:18:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-3353", "message": "Cool-down recommended"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:19:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-2083", "message": "mA regulation within limits"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:20:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-7791", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:21:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-3243", "message": "mA regulation within limits"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:22:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-5979", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:23:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-5303", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:24:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-5713", "message": "RPM stability restored"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:25:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-1466", "message": "Cool-down recommended"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:26:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-2093", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:27:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-8144", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0024", "timestamp": "2026-02-04T08:28:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-2959", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0025", "timestamp": "2026-02-04T08:00:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-6917", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0025", "timestamp": "2026-02-04T08:01:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-2258", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0025", "timestamp": "2026-02-04T08:02:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-9908", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0025", "timestamp": "2026-02-04T08:03:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-5447", "message": "RPM stability restored"}
+{"case_id": "CASE-0025", "timestamp": "2026-02-04T08:04:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-3354", "message": "RPM stability restored"}
+{"case_id": "CASE-0025", "timestamp": "2026-02-04T08:05:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-8944", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0025", "timestamp": "2026-02-04T08:06:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-4087", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0025", "timestamp": "2026-02-04T08:07:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-2867", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0025", "timestamp": "2026-02-04T08:08:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-8856", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0025", "timestamp": "2026-02-04T08:09:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-9570", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0025", "timestamp": "2026-02-04T08:10:00", "subsystem": "HV", "level": "ERROR", "message_id": "HV-3108", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0025", "timestamp": "2026-02-04T08:11:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-7960", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0025", "timestamp": "2026-02-04T08:12:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-1696", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0025", "timestamp": "2026-02-04T08:13:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-1971", "message": "mA regulation within limits"}
+{"case_id": "CASE-0025", "timestamp": "2026-02-04T08:14:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-2581", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0025", "timestamp": "2026-02-04T08:15:00", "subsystem": "HV", "level": "ERROR", "message_id": "HV-4277", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0025", "timestamp": "2026-02-04T08:16:00", "subsystem": "HV", "level": "ERROR", "message_id": "HV-6698", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0025", "timestamp": "2026-02-04T08:17:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-4962", "message": "RPM stability restored"}
+{"case_id": "CASE-0025", "timestamp": "2026-02-04T08:18:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-1229", "message": "Scan phase transition"}
+{"case_id": "CASE-0026", "timestamp": "2026-02-04T08:00:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-4033", "message": "mA regulation within limits"}
+{"case_id": "CASE-0026", "timestamp": "2026-02-04T08:01:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-7948", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0026", "timestamp": "2026-02-04T08:02:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-8633", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0026", "timestamp": "2026-02-04T08:03:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-5723", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0026", "timestamp": "2026-02-04T08:04:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-8486", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0026", "timestamp": "2026-02-04T08:05:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-8273", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0026", "timestamp": "2026-02-04T08:06:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-8011", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0026", "timestamp": "2026-02-04T08:07:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-7020", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0026", "timestamp": "2026-02-04T08:08:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-2723", "message": "mA regulation within limits"}
+{"case_id": "CASE-0026", "timestamp": "2026-02-04T08:09:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-2953", "message": "Cool-down recommended"}
+{"case_id": "CASE-0026", "timestamp": "2026-02-04T08:10:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-2666", "message": "mA regulation within limits"}
+{"case_id": "CASE-0026", "timestamp": "2026-02-04T08:11:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-3011", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0026", "timestamp": "2026-02-04T08:12:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-5472", "message": "mA regulation within limits"}
+{"case_id": "CASE-0026", "timestamp": "2026-02-04T08:13:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-7626", "message": "Cool-down recommended"}
+{"case_id": "CASE-0026", "timestamp": "2026-02-04T08:14:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-2770", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0026", "timestamp": "2026-02-04T08:15:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-2631", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0026", "timestamp": "2026-02-04T08:16:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-3934", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0026", "timestamp": "2026-02-04T08:17:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-2253", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0026", "timestamp": "2026-02-04T08:18:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-9270", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0026", "timestamp": "2026-02-04T08:19:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-1517", "message": "RPM stability restored"}
+{"case_id": "CASE-0026", "timestamp": "2026-02-04T08:20:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-6153", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:00:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-9037", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:01:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-3560", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:02:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-7189", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:03:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-3100", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:04:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-6591", "message": "RPM stability restored"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:05:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-7749", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:06:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-2391", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:07:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-1612", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:08:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-7900", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:09:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-6185", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:10:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-9001", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:11:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-6563", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:12:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-4305", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:13:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-9779", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:14:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-2506", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:15:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-8786", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:16:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-5945", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:17:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-6133", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:18:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-8425", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:19:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-9457", "message": "Scan phase transition"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:20:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-8656", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:21:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-8106", "message": "RPM stability restored"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:22:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-6968", "message": "Scan phase transition"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:23:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-5919", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:24:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-7757", "message": "Cooling flow nominal"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:25:00", "subsystem": "HV", "level": "WARN", "message_id": "HV-7649", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0027", "timestamp": "2026-02-04T08:26:00", "subsystem": "HV", "level": "ERROR", "message_id": "HV-8604", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:00:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-3883", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:01:00", "subsystem": "HV", "level": "ERROR", "message_id": "HV-1906", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:02:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-7668", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:03:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-3302", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:04:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-2976", "message": "mA regulation within limits"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:05:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-9605", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:06:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-6395", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:07:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-7928", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:08:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-5166", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:09:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-2850", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:10:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-5550", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:11:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-6049", "message": "mA regulation within limits"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:12:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-4926", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:13:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-6945", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:14:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-7364", "message": "kVp regulation deviation detected"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:15:00", "subsystem": "HV", "level": "ERROR", "message_id": "HV-5186", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:16:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-8190", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:17:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-1555", "message": "RPM stability restored"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:18:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-7765", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:19:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-5275", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:20:00", "subsystem": "CONTROL", "level": "INFO", "message_id": "CONTROL-9973", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:21:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-4010", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:22:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-6140", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:23:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-3131", "message": "RPM stability restored"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:24:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-3187", "message": "Protective interlock asserted"}
+{"case_id": "CASE-0028", "timestamp": "2026-02-04T08:25:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-5616", "message": "RPM stability restored"}
+{"case_id": "CASE-0029", "timestamp": "2026-02-04T08:00:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-4248", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0029", "timestamp": "2026-02-04T08:01:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-5262", "message": "mA regulation within limits"}
+{"case_id": "CASE-0029", "timestamp": "2026-02-04T08:02:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-9615", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0029", "timestamp": "2026-02-04T08:03:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-9096", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0029", "timestamp": "2026-02-04T08:04:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-5717", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0029", "timestamp": "2026-02-04T08:05:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-4531", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0029", "timestamp": "2026-02-04T08:06:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-7693", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0029", "timestamp": "2026-02-04T08:07:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-7056", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0029", "timestamp": "2026-02-04T08:08:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-7513", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0029", "timestamp": "2026-02-04T08:09:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-5198", "message": "mA regulation within limits"}
+{"case_id": "CASE-0029", "timestamp": "2026-02-04T08:10:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-6804", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0029", "timestamp": "2026-02-04T08:11:00", "subsystem": "CONTROL", "level": "ERROR", "message_id": "CONTROL-1745", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0029", "timestamp": "2026-02-04T08:12:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-7466", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0029", "timestamp": "2026-02-04T08:13:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-9253", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0029", "timestamp": "2026-02-04T08:14:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-8093", "message": "mA regulation within limits"}
+{"case_id": "CASE-0029", "timestamp": "2026-02-04T08:15:00", "subsystem": "TUBE", "level": "WARN", "message_id": "TUBE-6907", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0029", "timestamp": "2026-02-04T08:16:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-5321", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0029", "timestamp": "2026-02-04T08:17:00", "subsystem": "TUBE", "level": "ERROR", "message_id": "TUBE-8208", "message": "Tube warm-up initiated"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:00:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-9108", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:01:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-8499", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:02:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-3025", "message": "Cool-down recommended"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:03:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-5469", "message": "RPM stability restored"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:04:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-9618", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:05:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-6384", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:06:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-6300", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:07:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-8861", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:08:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-1095", "message": "Cooling deltaT rising"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:09:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-8423", "message": "RPM stability restored"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:10:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-3118", "message": "RPM stability restored"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:11:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-2158", "message": "RPM stability restored"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:12:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-7535", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:13:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-3525", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:14:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-6080", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:15:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-9021", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:16:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-7922", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:17:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-2522", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:18:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-3540", "message": "NVA spike observed during exposure"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:19:00", "subsystem": "COOL", "level": "INFO", "message_id": "COOL-5762", "message": "Cool-down recommended"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:20:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-5921", "message": "RPM stability restored"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:21:00", "subsystem": "TUBE", "level": "INFO", "message_id": "TUBE-2253", "message": "Tube readiness delayed"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:22:00", "subsystem": "HV", "level": "INFO", "message_id": "HV-2548", "message": "HV loop stabilized after reduced load"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:23:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-6823", "message": "Cool-down recommended"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:24:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-3941", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:25:00", "subsystem": "MECH", "level": "ERROR", "message_id": "MECH-6143", "message": "Spin-up time exceeded baseline"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:26:00", "subsystem": "CONTROL", "level": "WARN", "message_id": "CONTROL-5342", "message": "Scan aborted by controller"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:27:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-5248", "message": "RPM stability restored"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:28:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-8817", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:29:00", "subsystem": "COOL", "level": "WARN", "message_id": "COOL-8974", "message": "Cool-down recommended"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:30:00", "subsystem": "MECH", "level": "INFO", "message_id": "MECH-7471", "message": "RPM stability restored"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:31:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-4083", "message": "Rotor spin-up started"}
+{"case_id": "CASE-0030", "timestamp": "2026-02-04T08:32:00", "subsystem": "MECH", "level": "WARN", "message_id": "MECH-9824", "message": "RPM stability restored"}

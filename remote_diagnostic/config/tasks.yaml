@@ -1,0 +1,242 @@
+scan_context_builder_task:
+  description: >
+    You are given CT scan telemetry time series, structured logs, observed error codes,
+    and a baseline/threshold configuration.
+
+    Run metadata:
+    - case_id: {case_id}
+    - telemetry_path: {telemetry_path}
+    - error_codes_observed: {error_codes_observed}
+    - telemetry_summary: {telemetry_summary}
+
+    IMPORTANT:
+    Use telemetry_summary as the source of truth for computed stats, flags, and thresholds.
+    Do NOT invent telemetry values that are not present in telemetry_summary.
+
+    Your task is to:
+    1) Segment the scan into logical phases using Scan_Time_sec and Exposure_Time_sec.
+    2) Compute derived features (means, trends, variances, spike rates).
+    3) Compare all signals against provided baselines and warning/critical thresholds.
+    4) Explicitly list anomalies, warning flags, and critical flags with supporting telemetry facts.
+
+    Do NOT infer root causes. Do NOT speculate.
+    Ground every statement in observed data and thresholds.
+
+  expected_output: >
+    A structured JSON object containing:
+    - scan summary and phases
+    - derived telemetry features
+    - anomaly list with severity
+    - warning_flags and critical_flags
+    - baseline comparison explaining what changed
+
+  agent: scan_context_builder
+  output_file: output/scan_context.json
+
+evidence_retriever_task:
+  description: >
+    Review the scan context summary, anomalies, warning/critical flags, and observed error codes.
+
+    Run metadata:
+    - case_id: {case_id}
+    - context_dir: {context_dir}
+    - error_codes_observed: {error_codes_observed}
+
+    You MUST use your local file tools to gather evidence from the synthetic CT context pack.
+
+    Tool usage sequence (do this in order):
+    1) Use DirectoryReadTool on {context_dir} to list available files.
+       Identify these key files (or their equivalents):
+       - error_codes.json
+       - asset_metadata.json
+       - manual_chunks.jsonl
+       - past_tickets.jsonl
+       - service_reports.jsonl
+       - logs.jsonl
+       - pm_reports.jsonl
+       - cases.json
+       - README.md
+
+    2) Use JSONSearchTool on error_codes.json to find definitions for each code in {error_codes_observed}.
+       Extract: meaning, likely_causes_ranked, confirm_checks_remote, remote_actions_allowed,
+       onsite_actions_required, parts_commonly_needed, safety_notes.
+
+    3) Use Directory RAG Search (DirectorySearchTool) over {context_dir} to retrieve relevant evidence:
+       - Search for terms from the scan anomalies and flags (e.g., "Spinup_Time_sec", "Rotor_RPM", "NVA",
+         "Tube_NotReady_Delay", "Warmup_Time_sec", "Tube_kVp variance").
+       - Search using error codes from {error_codes_observed}.
+       - Retrieve similar historical cases from past_tickets and relevant manual chunks.
+
+    4) Use FileReadTool only when you need to open a specific file or confirm an exact snippet.
+
+    Evidence rules:
+    - Retrieve only the most relevant evidence snippets.
+    - Prefer error-code explanations, confirmatory checks, and similar historical cases.
+    - For each snippet, explain clearly why it matches the current scan context.
+    - Note any cautions or limits of the evidence.
+    - Do NOT diagnose or rank root causes.
+
+  expected_output: >
+    A JSON list of evidence items, each containing:
+    - source type and ID
+    - short snippet
+    - why it is relevant
+    - cautions or limitations
+
+  agent: evidence_retriever
+  context:
+    - scan_context_builder_task
+  output_file: output/evidence.json
+
+
+root_cause_ranker_task:
+  description: >
+    Using:
+    - the structured scan context (derived features and flags),
+    - retrieved evidence snippets,
+    - the predictive maintenance report (predicted failure mode + confidence),
+    - and the provided CT baselines and thresholds,
+
+    Run metadata:
+    - case_id: {case_id}
+    - error_codes_observed: {error_codes_observed}
+
+    Rank the most likely failure modes among:
+    - Bearing_Failure
+    - Filament_Failure
+    - High_Voltage_Instability
+
+    Rules:
+    - The PM report is a supporting prior, not ground truth.
+    - For the top-ranked cause, cite at least:
+      * two concrete telemetry facts, and
+      * one retrieved evidence snippet.
+    - Explicitly state evidence against each hypothesis.
+    - Include confirmatory remote checks and likely affected parts.
+
+  expected_output: >
+    A structured JSON output containing:
+    - ranked root causes with confidence scores
+    - telemetry evidence for and against each cause
+    - how the PM report influenced the ranking
+    - confirmatory remote checks
+    - likely parts involved
+
+  agent: root_cause_ranker
+  context:
+    - scan_context_builder_task
+    - evidence_retriever_task
+  output_file: output/root_cause_analysis.json
+
+
+remote_action_planner_task:
+  description: >
+    Based on the ranked root causes and their confidence:
+
+    Run metadata:
+    - case_id: {case_id}
+    - error_codes_observed: {error_codes_observed}
+
+    1) Propose a safe, step-by-step remote action plan.
+    2) Start with least intrusive confirmatory actions.
+    3) For each step, state:
+       - expected observation
+       - interpretation if successful
+       - interpretation if unsuccessful
+    4) Clearly define stop conditions and escalation criteria.
+    5) Respect safety constraints from error codes and manuals.
+
+  expected_output: >
+    A JSON action plan containing:
+    - ordered remote troubleshooting steps
+    - expected outcomes and interpretations
+    - explicit escalation and safety guidance
+
+  agent: remote_action_planner
+  context:
+    - root_cause_ranker_task
+  output_file: output/remote_actions.json
+
+
+ticket_triage_decider_task:
+  description: >
+    Convert the diagnostic outcome into a service ticket decision.
+
+    Run metadata:
+    - case_id: {case_id}
+    - error_codes_observed: {error_codes_observed}
+
+    Using:
+    - scan context and flags,
+    - ranked root causes with confidence,
+    - remote action feasibility,
+
+    Decide:
+    1) Severity (S0 Safety Stop, S1 Production Down, S2 Degraded/Predictive, S3 Monitor).
+    2) Whether the issue is likely resolvable remotely or requires on-site service.
+    3) Assign the correct service team.
+    4) Recommend the top 1–3 likely parts.
+    5) Produce a short customer-facing summary.
+
+    Justify all decisions using thresholds, telemetry behavior, and confidence levels.
+
+  expected_output: >
+    A structured JSON ticket decision containing:
+    - severity and justification
+    - remote vs onsite recommendation
+    - assigned team
+    - likely failure mode and confidence
+    - recommended parts
+    - customer-facing message
+    - next steps and data to collect
+
+  agent: ticket_triage_decider
+  context:
+    - scan_context_builder_task
+    - root_cause_ranker_task
+    - remote_action_planner_task
+  output_file: output/ticket_decision.json
+
+report_generator_task:
+  description: >
+    Generate a detailed CT Remote Diagnostics Markdown report for this run.
+
+    Run metadata:
+    - case_id: {case_id}
+    - error_codes_observed: {error_codes_observed}
+
+    You are given the full outputs of prior agents as context:
+    - scan_context (telemetry features, flags, anomalies)
+    - evidence (manual/ticket snippets)
+    - root_cause_analysis (ranked hypotheses + reasoning)
+    - remote_actions (step-by-step plan)
+    - ticket_decision (severity, assignment, parts, customer message)
+
+    REPORT REQUIREMENTS:
+    - Output MUST be Markdown.
+    - Do NOT introduce new facts or new hypotheses.
+    - Every statement must be traceable to the provided context.
+    - If something is missing, explicitly say "Not available in current inputs".
+
+    Include these sections (in order):
+    1) Executive Summary (top cause, confidence, severity, remote vs onsite)
+    2) Inputs & Run Metadata
+    3) Telemetry Summary (phases, key stats, warnings/critical flags, anomalies)
+    4) Evidence Retrieved (bulleted list; include why relevant + cautions)
+    5) Root Cause Ranking (table + for/against bullets per failure mode)
+    6) Remote Action Plan (steps with expected outcomes + escalation)
+    7) Ticket Decision (severity justification, team, parts, customer-facing message)
+    8) Limitations & Data Gaps
+    9) Appendix: Raw JSON references (short pointers only, no giant dumps)
+
+  expected_output: >
+    A complete Markdown report suitable for service engineering review.
+
+  agent: report_generator
+  context:
+    - scan_context_builder_task
+    - evidence_retriever_task
+    - root_cause_ranker_task
+    - remote_action_planner_task
+    - ticket_triage_decider_task
+  output_file: output/final_report.md

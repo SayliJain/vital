@@ -1,0 +1,142 @@
+```json
+{
+  "scan_summary": {
+    "case_id": "CASE-0001",
+    "phases": [
+      {
+        "name": "Pre-Scan",
+        "duration_sec": 1459.496115,
+        "mean_Scan_Time_sec": 1.0459365015731677,
+        "mean_Exposure_Time_sec": 0.9182774279540773,
+        "phases_count": 326
+      },
+      {
+        "name": "Scan",
+        "duration_sec": 168.198463,
+        "mean_Scan_Time_sec": 1.635852746091965,
+        "mean_Exposure_Time_sec": 1.095610775476031,
+        "phases_count": 54
+      },
+      {
+        "name": "Post-Scan",
+        "duration_sec": 3412.304422,
+        "mean_Scan_Time_sec": 1.370882649440486,
+        "mean_Exposure_Time_sec": 1.0722366063345437,
+        "phases_count": 100
+      }
+    ]
+  },
+  "derived_telemetry_features": {
+    "mean_Rotor_RPM": 8987.439200576018,
+    "mean_Spinup_Time_sec": 2.1237676075577374,
+    "mean_Cooling_DeltaT_sec": 3.132622849743581,
+    "mean_Tube_kVp": 120.00630217645386,
+    "mean_Tube_mA": 301.4843279790594,
+    "mean_Exposure_Time_sec": 1.0919287934639885,
+    "mean_Warmup_Time_sec": 8.571191525951706,
+    "mean_Tube_NotReady_Delay": 0.15416666666666667,
+    "mean_Scan_Time_sec": 1.3616561335532997,
+    "mean_NVA": 2.002083333333333,
+    "nva_spike_rate_per_min": 2.7563025210084033
+  },
+  "anomalies": {
+    "warning": [
+      {
+        "signal": "Spinup_Time_sec",
+        "max_observed": 3.223646208098548,
+        "threshold": 2.3
+      },
+      {
+        "signal": "Cooling_DeltaT_sec",
+        "max_observed": 4.467722788221859,
+        "threshold": 3.5
+      },
+      {
+        "signal": "Warmup_Time_sec",
+        "max_observed": 11.00854589510663,
+        "threshold": 9.5
+      },
+      {
+        "signal": "NVA",
+        "max_observed": 4.0,
+        "threshold": 1.6
+      },
+      {
+        "signal": "Tube_NotReady_Delay",
+        "event_count": 74
+      }
+    ],
+    "critical": [
+      {
+        "signal": "Spinup_Time_sec",
+        "max_observed": 3.223646208098548,
+        "threshold": 2.6
+      },
+      {
+        "signal": "Warmup_Time_sec",
+        "max_observed": 11.00854589510663,
+        "threshold": 11.0
+      },
+      {
+        "signal": "NVA",
+        "max_observed": 4.000000000000000,
+        "threshold": 2.3
+      }
+    ]
+  },
+  "warning_flags": [
+    "Spinup_Time_sec > 2.3 (max=3.224)",
+    "Cooling_DeltaT_sec > 3.5 (max=4.468)",
+    "Warmup_Time_sec > 9.5 (max=11.009)",
+    "NVA > 1.6 (max=4.000)",
+    "Tube_NotReady_Delay events = 74"
+  ],
+  "critical_flags": [
+    "Spinup_Time_sec > 2.6 (max=3.224)",
+    "Warmup_Time_sec > 11.0 (max=11.009)",
+    "NVA > 2.3 (max=4.000)"
+  ],
+  "baseline_comparison": {
+    "Rotor_RPM": {
+      "baseline": [8900, 9130],
+      "observed": [8770.51623877423, 9130.440099409087],
+      "status": "within thresholds"
+    },
+    "Spinup_Time_sec": {
+      "baseline": [1.9, 2.1],
+      "observed": [1.731812634073823, 3.223646208098548],
+      "status": "exceeded threshold"
+    },
+    "Cooling_DeltaT_sec": {
+      "baseline": [2.5, 3.2],
+      "observed": [2.418437561804378, 4.467722788221859],
+      "status": "exceeded threshold"
+    },
+    "Tube_kVp": {
+      "baseline": [119.5, 120.5],
+      "observed": [117.2657888000471, 123.5894369178593],
+      "status": "within thresholds"
+    },
+    "Tube_mA": {
+      "baseline": [290, 310],
+      "observed": [251.444041653196, 348.9688392135501],
+      "status": "within thresholds"
+    },
+    "Warmup_Time_sec": {
+      "baseline": [7.5, 8.5],
+      "observed": [7.259229618505283, 11.00854589510663],
+      "status": "exceeded threshold"
+    },
+    "Tube_NotReady_Delay": {
+      "baseline": [0, 0],
+      "observed": [0.0, 1.0],
+      "status": "exceeded threshold"
+    },
+    "NVA": {
+      "baseline": [1.0, 1.35],
+      "observed": [1.0, 4.0],
+      "status": "exceeded threshold"
+    }
+  }
+}
+```

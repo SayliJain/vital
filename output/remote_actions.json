@@ -1,0 +1,41 @@
+```json
+{
+  "action_plan": [
+    {
+      "step": "Compute kVp variance during exposure windows.",
+      "expected_observation": "Variance in kVp values over the exposure duration is recorded.",
+      "interpretation_if_successful": "Stable or minimal kVp variance indicates normal high voltage operation.",
+      "interpretation_if_unsuccessful": "Significant kVp variance suggests high voltage instability, aligning with the 'High_Voltage_Instability' failure mode."
+    },
+    {
+      "step": "Check NVA spike rate and correlation with Exposure_Time_sec.",
+      "expected_observation": "NVA spikes recorded along with their timing relative to exposure time.",
+      "interpretation_if_successful": "Low spike rate or no correlation during exposure indicates operation is within limits.",
+      "interpretation_if_unsuccessful": "High NVA spike rate correlating with exposure suggests instability, potentially confirming high voltage issues."
+    },
+    {
+      "step": "Check whether Tube_mA dips when NVA spikes occur.",
+      "expected_observation": "Tube_mA values recorded during NVA spikes.",
+      "interpretation_if_successful": "Stable Tube_mA during NVA spikes suggests the system is functioning correctly.",
+      "interpretation_if_unsuccessful": "Dips in Tube_mA when spikes are registered indicate a potential high voltage instability issue."
+    }
+  ],
+  "escalation_guidelines": {
+    "stop_conditions": [
+      "If significant kVp variance, high NVA spike rate, or Tube_mA dips are confirmed.",
+      "If safety protocols are compromised during checks."
+    ],
+    "escalation_criteria": [
+      "If any of the confirmatory checks indicate high voltage instability.",
+      "If operational limits are consistently violated, escalating to on-site technician engagement is required."
+    ]
+  },
+  "safety_guidance": {
+    "error_code": "HV-REG-001",
+    "safety_precausions": [
+      "Ensure all safety checks for high voltage systems are followed as per operating manuals.",
+      "Stand clear of high voltage components when checking telemetry remotely."
+    ]
+  }
+}
+```

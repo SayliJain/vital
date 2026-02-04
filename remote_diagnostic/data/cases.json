@@ -1,0 +1,314 @@
+[
+  {
+    "case_id": "CASE-0001",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Bearing_Failure",
+    "error_codes_observed": [
+      "TUBE-FIL-002",
+      "COOL-FLW-004"
+    ]
+  },
+  {
+    "case_id": "CASE-0002",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Filament_Failure",
+    "error_codes_observed": [
+      "TUBE-FIL-002"
+    ]
+  },
+  {
+    "case_id": "CASE-0003",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Bearing_Failure",
+    "error_codes_observed": [
+      "TUBE-FIL-002"
+    ]
+  },
+  {
+    "case_id": "CASE-0004",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Healthy",
+    "error_codes_observed": [
+      "COOL-FLW-004",
+      "MECH-BRG-003"
+    ]
+  },
+  {
+    "case_id": "CASE-0005",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "High_Voltage_Instability",
+    "error_codes_observed": [
+      "HV-REG-001",
+      "COOL-FLW-004"
+    ]
+  },
+  {
+    "case_id": "CASE-0006",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Healthy",
+    "error_codes_observed": [
+      "MECH-BRG-003"
+    ]
+  },
+  {
+    "case_id": "CASE-0007",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Filament_Failure",
+    "error_codes_observed": [
+      "MECH-BRG-003"
+    ]
+  },
+  {
+    "case_id": "CASE-0008",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Bearing_Failure",
+    "error_codes_observed": [
+      "MECH-BRG-003"
+    ]
+  },
+  {
+    "case_id": "CASE-0009",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Bearing_Failure",
+    "error_codes_observed": [
+      "TUBE-FIL-002"
+    ]
+  },
+  {
+    "case_id": "CASE-0010",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Bearing_Failure",
+    "error_codes_observed": [
+      "COOL-FLW-004",
+      "TUBE-FIL-002"
+    ]
+  },
+  {
+    "case_id": "CASE-0011",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Filament_Failure",
+    "error_codes_observed": [
+      "COOL-FLW-004",
+      "TUBE-FIL-002"
+    ]
+  },
+  {
+    "case_id": "CASE-0012",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "High_Voltage_Instability",
+    "error_codes_observed": [
+      "MECH-BRG-003"
+    ]
+  },
+  {
+    "case_id": "CASE-0013",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Bearing_Failure",
+    "error_codes_observed": [
+      "MECH-BRG-003"
+    ]
+  },
+  {
+    "case_id": "CASE-0014",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Bearing_Failure",
+    "error_codes_observed": [
+      "MECH-BRG-003",
+      "TUBE-FIL-002"
+    ]
+  },
+  {
+    "case_id": "CASE-0015",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Filament_Failure",
+    "error_codes_observed": [
+      "COOL-FLW-004"
+    ]
+  },
+  {
+    "case_id": "CASE-0016",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Bearing_Failure",
+    "error_codes_observed": [
+      "COOL-FLW-004"
+    ]
+  },
+  {
+    "case_id": "CASE-0017",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Bearing_Failure",
+    "error_codes_observed": [
+      "TUBE-FIL-002"
+    ]
+  },
+  {
+    "case_id": "CASE-0018",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Bearing_Failure",
+    "error_codes_observed": [
+      "MECH-BRG-003",
+      "TUBE-FIL-002"
+    ]
+  },
+  {
+    "case_id": "CASE-0019",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Healthy",
+    "error_codes_observed": [
+      "HV-REG-001"
+    ]
+  },
+  {
+    "case_id": "CASE-0020",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "High_Voltage_Instability",
+    "error_codes_observed": [
+      "COOL-FLW-004"
+    ]
+  },
+  {
+    "case_id": "CASE-0021",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Healthy",
+    "error_codes_observed": [
+      "TUBE-FIL-002"
+    ]
+  },
+  {
+    "case_id": "CASE-0022",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "High_Voltage_Instability",
+    "error_codes_observed": [
+      "MECH-BRG-003",
+      "COOL-FLW-004"
+    ]
+  },
+  {
+    "case_id": "CASE-0023",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Filament_Failure",
+    "error_codes_observed": [
+      "MECH-BRG-003",
+      "HV-REG-001"
+    ]
+  },
+  {
+    "case_id": "CASE-0024",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Filament_Failure",
+    "error_codes_observed": [
+      "TUBE-FIL-002"
+    ]
+  },
+  {
+    "case_id": "CASE-0025",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "High_Voltage_Instability",
+    "error_codes_observed": [
+      "TUBE-FIL-002",
+      "HV-REG-001"
+    ]
+  },
+  {
+    "case_id": "CASE-0026",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Filament_Failure",
+    "error_codes_observed": [
+      "MECH-BRG-003"
+    ]
+  },
+  {
+    "case_id": "CASE-0027",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Healthy",
+    "error_codes_observed": [
+      "TUBE-FIL-002"
+    ]
+  },
+  {
+    "case_id": "CASE-0028",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Healthy",
+    "error_codes_observed": [
+      "MECH-BRG-003",
+      "COOL-FLW-004"
+    ]
+  },
+  {
+    "case_id": "CASE-0029",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Filament_Failure",
+    "error_codes_observed": [
+      "TUBE-FIL-002",
+      "MECH-BRG-003"
+    ]
+  },
+  {
+    "case_id": "CASE-0030",
+    "asset_id": "CT-IND-0001",
+    "telemetry_source": "CT_Tube_Labelled_TimeSeries_Dataset.xlsx",
+    "telemetry_join_key": "Time_sec",
+    "true_label_for_eval": "Bearing_Failure",
+    "error_codes_observed": [
+      "MECH-BRG-003"
+    ]
+  }
+]
